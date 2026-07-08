@@ -1,0 +1,64 @@
+{
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "data": {
+    "name": "世界名",
+    "description": "世界简介。例如: \"某沿海城市的一所全寄宿制高中。五个学院、竹林、人工湖、午夜的天台。\"",
+    "personality": "",
+    "scenario": "",
+    "first_mes": "【开场场景】\n\n环境描写 + 氛围营造。\n给出{{user}}的初始位置、身份、可做的事。\n\n结尾留白，等待{{user}}行动。\n",
+    "mes_example": "",
+    "creator_notes": "建筑策略：\n1. 地点 → triggered WB（关键词触发场景描述）\n2. NPC → triggered WB（名字触发角色档案）\n3. 规则 → passive WB（keys=[] 始终生效）\n4. 可选：Tavern Helper MVU 追踪状态",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "tags": [],
+    "creator": "",
+    "character_version": "1.0",
+    "alternate_greetings": [],
+    "extensions": {
+      "talkativeness": "0.5",
+      "fav": false,
+      "world": "--世界名",
+      "depth_prompt": {
+        "prompt": "",
+        "depth": 4,
+        "role": "system"
+      }
+    },
+    "character_book": {
+      "entries": [
+        {
+          "id": 1,
+          "keys": [],
+          "comment": "世界观（始终生效）",
+          "content": "# 基础信息\n世界名称: '...'\n核心设定: '...'\n\n# 地理环境\n...\n\n# 社会规则\n...\n\n# 叙事规则\n- 禁止扮演{{user}}\n- 保持场景细节\n- 以第二人称叙事",
+          "constant": true,
+          "enabled": true,
+          "position": "before_char",
+          "insertion_order": 10
+        },
+        {
+          "id": 100,
+          "keys": ["地点关键词"],
+          "comment": "地点: XXX",
+          "content": "地点名称: XXX\n描述: ...\n可交互: ...\n常驻NPC: ...",
+          "constant": false,
+          "enabled": true,
+          "position": "before_char",
+          "insertion_order": 50
+        },
+        {
+          "id": 200,
+          "keys": ["NPC名称"],
+          "comment": "NPC: XXX",
+          "content": "姓名: XXX\n年龄: \n身份: \n外貌: \n性格: \n与{{user}}关系: \n攻略提示: ",
+          "constant": false,
+          "enabled": true,
+          "position": "after_char",
+          "insertion_order": 100
+        }
+      ]
+    },
+    "group_only_greetings": []
+  }
+}

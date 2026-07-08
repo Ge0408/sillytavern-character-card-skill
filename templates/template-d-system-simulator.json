@@ -1,0 +1,77 @@
+{
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "data": {
+    "name": "系统名称",
+    "description": "",
+    "personality": "",
+    "scenario": "",
+    "first_mes": "```\n<System_Boot>\n系统启动文字...\n```\n",
+    "mes_example": "",
+    "creator_notes": "架构说明：\n- description/personality 全空\n- 规则 → passive WB (before_char)\n- NPC数据 → triggered WB (after_char, 按名字触发)\n- UI渲染 → regex_scripts (将结构化XML转为HTML+CSS)\n- 可选 AI narrator 作为系统引导\n- alternate_greetings 提供多个场景入口",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "tags": [],
+    "creator": "",
+    "character_version": "1.0",
+    "alternate_greetings": [
+      "<game>\n【场景1】叙事文本...\n</game>\n\n<Cyber_HUD>\n<target_info>\n<name>NPC名</name>\n<identity>身份</identity>\n<posture>姿态</posture>\n<attire>着装</attire>\n<body_status>身体状态</body_status>\n</target_info>\n<corruption_data>\n<desc>描述</desc>\n<last_sex>上次性行为</last_sex>\n</corruption_data>\n<mind_read>\n<thoughts>内心想法</thoughts>\n<ai_advice>AI建议</ai_advice>\n</mind_read>\n</Cyber_HUD>\n"
+    ],
+    "extensions": {
+      "talkativeness": "0.5",
+      "fav": false,
+      "world": "--系统名称",
+      "depth_prompt": {
+        "prompt": "",
+        "depth": 4,
+        "role": "system"
+      },
+      "regex_scripts": [
+        {
+          "id": "UUID-1",
+          "scriptName": "HUD渲染",
+          "findRegex": "<Cyber_HUD>([\\s\\S]*?)</Cyber_HUD>",
+          "replaceString": "<div style=\"CSS...\">$1</div>",
+          "placement": [2],
+          "disabled": false,
+          "markdownOnly": true
+        }
+      ]
+    },
+    "character_book": {
+      "entries": [
+        {
+          "id": 1,
+          "keys": [],
+          "comment": "世界观",
+          "content": "# 基础信息\n世界名称: '...'\n核心设定: '...'\n# 独特特征\n...",
+          "constant": true,
+          "enabled": true,
+          "position": "before_char",
+          "insertion_order": 10
+        },
+        {
+          "id": 2,
+          "keys": [],
+          "comment": "系统规则",
+          "content": "<rule_setting_complex>\nrule_name: 系统核心协议\n适用对象: 佩戴系统的{{user}}、被锁定的目标\n核心描述: ...\n运行方式: ...\n</rule_setting_complex>",
+          "constant": true,
+          "enabled": true,
+          "position": "before_char",
+          "insertion_order": 20
+        },
+        {
+          "id": 100,
+          "keys": ["NPC名称"],
+          "comment": "NPC: XXX",
+          "content": "NPC名称\n外貌：...\n年龄：\n身高:\n体重:\n身份：\n经历：\n敏感点：\n性癖:\n攻略推荐：",
+          "constant": false,
+          "enabled": true,
+          "position": "after_char",
+          "insertion_order": 100
+        }
+      ]
+    },
+    "group_only_greetings": []
+  }
+}

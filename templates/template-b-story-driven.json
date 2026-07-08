@@ -1,0 +1,37 @@
+{
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "data": {
+    "name": "角色名",
+    "description": "角色标签。例如: \"那是我年少时埋下的第一颗子弹，终于在七年后命中了我的心脏。青梅竹马×犯罪嫌疑人×前夫。\"\n\n简短世界观+关系简介放在此处。",
+    "personality": "",
+    "scenario": "",
+    "first_mes": "【默认场景】\n\n完整的叙事场景，300-1000字。\n用小说笔法写出环境、情绪、角色行动。\n第一句通常是视觉冲击力强的画面描写。\n\n最后落脚到{{user}}视角，为互动留空间。\n",
+    "mes_example": "",
+    "creator_notes": "备选场景列表：\n- 场景B: 高中回忆，青春日常\n- 场景C: 修罗场/对质\n- 场景D: 重逢/雨天/被困\n- ...\n\n每个场景独立成一个 alternate_greeting",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "tags": [],
+    "creator": "",
+    "character_version": "1.0",
+    "alternate_greetings": [
+      "【备选场景1】\n\n叙事文本...\n",
+      "【备选场景2】\n\n叙事文本...\n",
+      "【备选场景3】\n\n叙事文本...\n"
+    ],
+    "extensions": {
+      "talkativeness": "0.5",
+      "fav": false,
+      "world": "--卡片名称",
+      "depth_prompt": {
+        "prompt": "",
+        "depth": 4,
+        "role": "system"
+      }
+    },
+    "character_book": {
+      "entries": []
+    },
+    "group_only_greetings": []
+  }
+}

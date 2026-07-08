@@ -1,0 +1,33 @@
+{
+  "spec": "chara_card_v3",
+  "spec_version": "3.0",
+  "data": {
+    "name": "角色名",
+    "description": "全写在这里——人物背景、外貌、经历、性格。\n\nYAML风格推荐：\n\n姓名: \n年龄: \n身份: \n背景:\n  家庭:\n  经历:\n  现状:\n外貌:\n  体型:\n  特征:\n性格:\n  主色:\n  底色:\n  点缀:\n关系:\n  与{{user}}:\n",
+    "personality": "",
+    "scenario": "",
+    "first_mes": "**场景描写**\n\n环境、氛围、角色的位置与状态。\n\n**角色第一句话**\n\n\"对话内容\"\n",
+    "mes_example": "",
+    "creator_notes": "",
+    "system_prompt": "",
+    "post_history_instructions": "",
+    "tags": [],
+    "creator": "",
+    "character_version": "1.0",
+    "alternate_greetings": [],
+    "extensions": {
+      "talkativeness": "0.5",
+      "fav": false,
+      "world": "--卡片名称",
+      "depth_prompt": {
+        "prompt": "",
+        "depth": 4,
+        "role": "system"
+      }
+    },
+    "character_book": {
+      "entries": []
+    },
+    "group_only_greetings": []
+  }
+}
